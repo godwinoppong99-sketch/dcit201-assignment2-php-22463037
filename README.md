@@ -1,6 +1,6 @@
 # DCIT 201 Assignment 2: Object-Oriented Programming in PHP
 
-**Name:** Godwin Oppong  
+**Name:** GODWIN OPPONG   
 **Student ID:** 22463037  
 **Repository:** https://github.com/godwinoppong99-sketch/dcit201-assignment2-php-22463037
 
