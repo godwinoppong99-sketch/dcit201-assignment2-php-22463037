@@ -4,24 +4,6 @@
 **Student ID:** 22463037  
 **Repository:** https://github.com/godwinoppong99-sketch/dcit201-assignment2-php-22463037
 
-Each question has its own folder. The examples use basic control flow, descriptive variable names, and comments to make the steps easier to follow. Use PHP 8.1 or newer because this assignment uses enums and readonly properties.
-
-## How to run each question
-
-Open a terminal in the repository folder. Run each command from the repository root:
-
-```text
-cd q1-encapsulation
-php index.php
-
-cd ..\q2-inheritance
-php index.php
-
-cd ..\q3-polymorphism
-php index.php
-
-cd ..\q4-abstraction
-php index.php
 ```
 
 ## Question 1: Encapsulation
@@ -141,5 +123,5 @@ The CSV and Markdown files are included in `q4-abstraction/output/`.
 
 ## AI use statement
 
-I used AI to help me understand the assignment, write beginner-friendly code, and find and correct code problems.
+I used AI to help me understand the assignment, and find and correct code problems after writing my codes.
 
